@@ -16,7 +16,7 @@
     "@ckeditor/ckeditor5-essentials": "40.1.0",
     "@ckeditor/ckeditor5-heading": "40.1.0",
     "@ckeditor/ckeditor5-horizontal-line": "40.1.0",
-    "@ckeditor/ckeditor5-html-support": "40.1.0",
+    "@ckeditor/ckeditor5-html-support": "47.6.0",
     "@ckeditor/ckeditor5-image": "40.1.0",
     "@ckeditor/ckeditor5-indent": "40.1.0",
     "@ckeditor/ckeditor5-link": "40.1.0",
